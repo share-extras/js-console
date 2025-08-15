@@ -1,8 +1,11 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 
-<model name="jsc:jsconsole-model" xmlns="http://www.alfresco.org/model/dictionary/1.0">
+<model name="jsc:jsconsole-model"
+		xmlns="http://www.alfresco.org/model/dictionary/1.0"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xsi:schemaLocation="http://www.alfresco.org/model/dictionary/1.0 https://raw.githubusercontent.com/Alfresco/alfresco-community-repo/refs/tags/25.1.0.1/repository/src/main/resources/alfresco/model/modelSchema.xsd">
 
-	<description>Javascript Console Model </description>
+	<description>Javascript Console Model</description>
 	<version>1.0</version>
 
 	<imports>
